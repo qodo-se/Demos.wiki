@@ -1,0 +1,1 @@
+- Internationalization i18n must be implemented for en_US and de_DE
